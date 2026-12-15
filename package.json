@@ -111,19 +111,19 @@
   "dependencies": {
     "@prettier/sync": "0.6.1",
     "dayjs": "1.11.23",
-    "glob": "14.0.7",
+    "glob": "14.0.8",
     "ignore": "7.0.17",
     "lodash": "4.18.1",
     "p-debounce": "6.0.0",
     "pluralize": "8.0.0",
-    "remove-markdown": "0.8.2",
+    "remove-markdown": "0.8.3",
     "sentence-splitter": "5.1.0",
     "shelljs": "0.10.0",
     "uuid": "14.0.3",
     "valid-url": "1.0.9"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@textlint/ast-node-types": "16.1.4",
     "@types/lodash": "4.17.28",
     "@types/node": "26.6.11",
