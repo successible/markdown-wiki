@@ -111,7 +111,7 @@
   "dependencies": {
     "@prettier/sync": "0.6.1",
     "dayjs": "1.11.23",
-    "glob": "14.0.8",
+    "glob": "14.0.9",
     "ignore": "7.0.17",
     "lodash": "4.18.1",
     "p-debounce": "6.0.0",
@@ -123,14 +123,14 @@
     "valid-url": "1.0.9"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@textlint/ast-node-types": "16.1.4",
     "@types/lodash": "4.17.28",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/pluralize": "0.0.33",
-    "@types/shelljs": "0.10.0",
+    "@types/shelljs": "0.10.1",
     "@types/valid-url": "1.0.7",
-    "@types/vscode": "1.146.0",
+    "@types/vscode": "1.150.0",
     "@vscode/vsce": "4.1.1",
     "typescript": "7.0.2"
   }
